@@ -1,0 +1,32 @@
+module.exports = {
+  plugins: {
+    'postcss-import': {},
+    'tailwindcss/nesting': {},
+    'tailwindcss': {},
+    'postcss-preset-env': {
+      features: {
+        'nesting-rules': true,
+        'custom-media-queries': true,
+        'color-mod-function': true,
+        'custom-selectors': true,
+        'color-hex-alpha': true,
+        'color-rebeccapurple': true,
+        'color-rgb': true,
+        'color-hsl': true,
+        'color-gray': true,
+        'system-ui-font-family': true,
+        'font-variant-property': true,
+        'place-properties': true,
+        'all-property': true,
+        'any-link-pseudo-class': true,
+        'matches-pseudo-class': true,
+        'not-pseudo-class': true,
+        'overflow-property': true,
+        'overflow-wrap-property': true,
+        'focus-visible-pseudo-class': true,
+        'focus-within-pseudo-class': true,
+      },
+    },
+    'autoprefixer': {},
+  },
+};
