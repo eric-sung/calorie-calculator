@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 
 export default function Header() {
   const [isToolsOpen, setIsToolsOpen] = useState(false);
@@ -10,20 +11,16 @@ export default function Header() {
     <header className="bg-white shadow-sm relative">
       <div className="container mx-auto px-4 py-4 flex justify-between items-center">
         <Link href="/" className="flex items-center space-x-2">
-          <svg
-            className="w-8 h-8 text-blue-600"
-            fill="none"
-            stroke="currentColor"
-            viewBox="0 0 24 24"
-            xmlns="http://www.w3.org/2000/svg"
-          >
-            <path
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              strokeWidth={2}
-              d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"
+          <div className="w-8 h-8 relative">
+            <Image
+              src="/android-chrome-192x192.png"
+              alt="Unnormal Calculator Logo"
+              width={32}
+              height={32}
+              className="w-full h-auto"
+              priority
             />
-          </svg>
+          </div>
           <span className="text-xl font-bold text-gray-800">Unnormal Calculator</span>
         </Link>
         
