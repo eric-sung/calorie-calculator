@@ -74,6 +74,13 @@ export default function Header() {
                 <div className="font-medium">Food Tracker</div>
                 <p className="text-sm text-gray-500">Log and track your daily meals</p>
               </Link>
+              <Link 
+                href="/converters" 
+                className="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600"
+              >
+                <div className="font-medium">Unit Converter</div>
+                <p className="text-sm text-gray-500">Convert between different units</p>
+              </Link>
             </div>
           </div>
           
