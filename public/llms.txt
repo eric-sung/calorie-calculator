@@ -1,0 +1,14 @@
+/* TEAM */
+  Site: https://yourdomain.com
+  Twitter: @yourtwitter
+  Contact: your@email.com
+
+/* THANKS */
+  Thanks for visiting our website!
+
+/* SITE */
+  Last update: 2025/10/20
+  Language: English
+  Doctype: HTML5
+  Components: React, Next.js, Tailwind CSS
+  Software: VSCode
