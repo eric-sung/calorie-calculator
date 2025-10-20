@@ -9,6 +9,7 @@ export default function Home() {
           <h1 className="text-4xl md:text-5xl font-bold mb-6">
             Take Control of Your Health with Calorie Tracking
           </h1>
+          <br/>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
             Use our all-in-one health tools to easily track your daily calorie intake and expenditure, helping you achieve your fitness goals
           </p>
@@ -161,7 +162,7 @@ export default function Home() {
       {/* Footer CTA */}
       <footer className="bg-gray-800 text-white py-12 px-4">
         <div className="max-w-6xl mx-auto text-center">
-          <h2 className="text-2xl font-bold mb-4">Questions or Suggestions?</h2>
+          <h2 className="text-gray-300 text-2xl font-bold mb-4">Questions or Suggestions?</h2>
           <p className="text-gray-300 mb-6 max-w-2xl mx-auto">
             We're here to help. If you have any questions or suggestions, feel free to contact us anytime.
           </p>
