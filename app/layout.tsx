@@ -3,6 +3,7 @@ import { Inter, Plus_Jakarta_Sans } from 'next/font/google';
 import './globals.css';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import { GoogleAnalytics } from './components/GoogleAnalytics';
 
 // Configure Inter for body text
 const inter = Inter({ 
@@ -68,8 +69,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={`${inter.variable} ${plusJakarta.variable} h-full`}>
-      <body className="font-sans flex flex-col min-h-screen">
+    <html lang="en" className={`${inter.variable} ${plusJakarta.variable}`}>
+      <head>
+        {process.env.NODE_ENV === 'production' && <GoogleAnalytics />}
+      </head>
+      <body className={`${inter.className} bg-gray-50 text-gray-900 min-h-screen flex flex-col`}>
         <Header />
         <main className="flex-grow">
           {children}

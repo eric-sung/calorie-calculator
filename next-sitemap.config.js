@@ -1,6 +1,6 @@
 /** @type {import('next-sitemap').IConfig} */
 module.exports = {
-  siteUrl: 'https://calorie-calculator-app-git-main-eric-sung.vercel.app',
+  siteUrl: 'https://unnormal.online',
   generateRobotsTxt: true,
   robotsTxtOptions: {
     policies: [
@@ -15,7 +15,7 @@ module.exports = {
       },
     ],
     additionalSitemaps: [
-      'https://calorie-calculator-app-git-main-eric-sung.vercel.app/sitemap.xml',
+      'https://unnormal.online/sitemap.xml',
     ],
   },
   exclude: ['/api/*', '/_next/*', '/server-sitemap.xml'],
