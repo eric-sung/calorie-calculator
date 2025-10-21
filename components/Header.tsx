@@ -21,7 +21,7 @@ export default function Header() {
               priority
             />
           </div>
-          <span className="text-xl font-bold text-gray-800">Unnormal Calculator</span>
+          <span className="text-xl font-bold text-gray-800">Unnormal Toolbox</span>
         </Link>
         
         <nav className="hidden md:flex items-center space-x-6">

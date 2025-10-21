@@ -8,9 +8,9 @@ export default function Footer() {
       <div className="container mx-auto px-4 py-12">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-10">
           <div>
-            <h3 className="text-xl font-bold mb-4 text-gray-900">Unnormal Calculator</h3>
+            <h3 className="text-xl font-bold mb-4 text-gray-900">Unnormal Toolbox</h3>
             <p className="text-gray-600 text-base leading-relaxed">
-              A collection of useful calculators for your daily needs.
+              A collection of useful toolbox for your daily needs.
             </p>
           </div>
           
@@ -73,7 +73,7 @@ export default function Footer() {
         
         <div className="mt-12 pt-8 border-t border-gray-200 text-center">
           <div className="text-center md:text-left text-gray-600 text-sm">
-            &copy; {currentYear} Unnormal Calculator. All rights reserved.
+            &copy; {currentYear} Unnormal Toolbox. All rights reserved.
           </div>
         </div>
       </div>
