@@ -47,29 +47,15 @@ export default function Header() {
             </button>
             
             <div 
-              className={`absolute left-0 w-64 bg-white rounded-lg shadow-lg py-2 z-10 ${isToolsOpen ? 'block' : 'hidden'} group-hover:block`}
+              className={`absolute left-0 w-72 bg-white rounded-lg shadow-lg py-2 z-10 ${isToolsOpen ? 'block' : 'hidden'} group-hover:block`}
               onMouseLeave={() => setIsToolsOpen(false)}
             >
               <Link 
-                href="/tools/calculator" 
+                href="/calorie-tools" 
                 className="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600"
               >
-                <div className="font-medium">Daily Calorie Calculator</div>
-                <p className="text-sm text-gray-500">Calculate your daily calorie needs</p>
-              </Link>
-              <Link 
-                href="/tools/exercise" 
-                className="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600"
-              >
-                <div className="font-medium">Exercise Calculator</div>
-                <p className="text-sm text-gray-500">Track calories burned during workouts</p>
-              </Link>
-              <Link 
-                href="/tools/food-tracker" 
-                className="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600"
-              >
-                <div className="font-medium">Food Tracker</div>
-                <p className="text-sm text-gray-500">Log and track your daily meals</p>
+                <div className="font-medium">Calorie Tools Collection</div>
+                <p className="text-sm text-gray-500">All-in-one nutrition and fitness calculators</p>
               </Link>
               <Link 
                 href="/converters" 
