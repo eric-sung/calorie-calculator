@@ -1,4 +1,35 @@
+# robots.txt for Calorie Calculator App
+# Last updated: 2025-10-21
+
+# Global rules
 User-agent: *
 Allow: /
+Disallow: /api/
+Disallow: /_next/static/
+Disallow: /_next/image/
+Disallow: /private/
+Disallow: /admin/
 
-Sitemap: https://yourdomain.com/sitemap.xml
+# Crawl delay (requests per second)
+Crawl-delay: 10
+
+# Sitemap location
+Sitemap: https://calorie-calculator-app-git-main-eric-sung.vercel.app/sitemap.xml
+
+# Allow all search engines to index the site
+# Block specific pages if needed
+# Disallow: /temporary/
+# Disallow: /search/
+
+# Allow all search engines to index the images
+User-agent: Googlebot-Image
+Allow: /*
+
+# Allow all search engines to index the CSS and JS files
+User-agent: *
+Allow: /*.css$
+Allow: /*.js$
+
+# Block specific search engines if needed
+# User-agent: BadBot
+# Disallow: /
