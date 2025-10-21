@@ -12,6 +12,11 @@ export default function ToolsPage() {
       description: 'Calculate calories burned during various exercises',
       href: '/tools/exercise',
     },
+    {
+      name: 'Video Downloader',
+      description: 'Download videos from YouTube, TikTok, and Twitter',
+      href: '/tools/video-downloader',
+    },
   ];
 
   return (

@@ -64,6 +64,13 @@ export default function Header() {
                 <div className="font-medium">Unit Converter</div>
                 <p className="text-sm text-gray-500">Convert between different units</p>
               </Link>
+              <Link 
+                href="/video-tools" 
+                className="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600"
+              >
+                <div className="font-medium">Video Downloader</div>
+                <p className="text-sm text-gray-500">Download videos from various platforms</p>
+              </Link>
             </div>
           </div>
           
