@@ -1,0 +1,49 @@
+{
+  "title": "Calorie Calculator - Track Your Daily Nutrition & Health",
+  "description": "Free online calorie calculator to help you track your daily nutrition, plan healthy meals, and achieve your fitness goals. Calculate your daily calorie needs now!",
+  "keywords": ["calorie calculator", "nutrition tracker", "weight loss", "healthy eating", "diet plan", "calorie counter", "fitness tracker", "health calculator"],
+  "author": "Calorie Calculator Team",
+  "publisher": "Calorie Calculator App",
+  "canonical": "https://calorie-calculator-app-git-main-eric-sung.vercel.app",
+  "openGraph": {
+    "type": "website",
+    "url": "https://calorie-calculator-app-git-main-eric-sung.vercel.app",
+    "title": "Calorie Calculator - Track Your Daily Nutrition & Health",
+    "description": "Free online calorie calculator to help you track your daily nutrition, plan healthy meals, and achieve your fitness goals.",
+    "site_name": "Calorie Calculator",
+    "images": [
+      {
+        "url": "https://calorie-calculator-app-git-main-eric-sung.vercel.app/images/og-image.jpg",
+        "width": 1200,
+        "height": 630,
+        "alt": "Calorie Calculator - Track Your Nutrition"
+      }
+    ]
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "site": "@CalorieCalcApp",
+    "creator": "@CalorieCalcApp",
+    "title": "Calorie Calculator - Track Your Daily Nutrition & Health",
+    "description": "Free online calorie calculator to help you track your daily nutrition, plan healthy meals, and achieve your fitness goals.",
+    "image": "https://calorie-calculator-app-git-main-eric-sung.vercel.app/images/twitter-card.jpg"
+  },
+  "structuredData": {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Calorie Calculator",
+    "url": "https://calorie-calculator-app-git-main-eric-sung.vercel.app",
+    "description": "Free online calorie calculator to help you track your daily nutrition, plan healthy meals, and achieve your fitness goals.",
+    "applicationCategory": "HealthApplication",
+    "operatingSystem": "Web Browser",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "creator": {
+      "@type": "Organization",
+      "name": "Calorie Calculator App"
+    }
+  }
+}
